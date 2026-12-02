@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="440" viewBox="0 0 240 440" font-family="Arial, Helvetica, sans-serif">
+  <!-- Celular -->
+  <rect x="4" y="4" width="232" height="432" rx="30" fill="#4a1630"/>
+  <rect x="12" y="12" width="216" height="416" rx="24" fill="#fff0f6"/>
+  <rect x="90" y="18" width="60" height="8" rx="4" fill="#4a1630"/>
+
+  <!-- Barra superior -->
+  <rect x="12" y="34" width="216" height="44" fill="#ffd1e3"/>
+  <text x="120" y="62" text-anchor="middle" font-size="15" font-weight="bold" fill="#b0125c">Mapa de zonas</text>
+
+  <!-- Mapa -->
+  <rect x="20" y="88" width="200" height="250" rx="14" fill="#ffe6f0"/>
+  <g stroke="#ffffff" stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M26 140H214M26 215H214M26 290H214"/>
+    <path d="M70 94V332M140 94V332M195 94V332"/>
+    <path d="M26 100L110 190L214 326" stroke-width="6"/>
+  </g>
+  <g stroke="#ffc2dc" stroke-width="1.5" fill="none">
+    <path d="M26 178H214M26 252H214M105 94V332M168 94V332"/>
+  </g>
+
+  <!-- Zonas aproximadas -->
+  <circle cx="100" cy="172" r="34" fill="#ff5c9d" fill-opacity="0.45" stroke="#e0156f" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="166" cy="252" r="28" fill="#e0156f" fill-opacity="0.4" stroke="#b0125c" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="58" cy="288" r="22" fill="#ff8fb8" fill-opacity="0.55" stroke="#e0156f" stroke-width="2" stroke-dasharray="5 4"/>
+
+  <!-- Filtros -->
+  <g font-size="11" font-weight="bold" fill="#4a1630" text-anchor="middle">
+    <rect x="20" y="350" width="60" height="26" rx="13" fill="#ffc2dc"/>
+    <text x="50" y="367">Tipo</text>
+    <rect x="88" y="350" width="70" height="26" rx="13" fill="#ffc2dc"/>
+    <text x="123" y="367">Horario</text>
+    <rect x="166" y="350" width="54" height="26" rx="13" fill="#ffc2dc"/>
+    <text x="193" y="367">Hoy</text>
+  </g>
+
+  <!-- Botón de reporte -->
+  <rect x="20" y="388" width="200" height="30" rx="15" fill="#e0156f"/>
+  <text x="120" y="408" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffffff">Reportar incidente</text>
+</svg>
